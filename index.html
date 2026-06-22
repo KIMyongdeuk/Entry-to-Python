@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Block to Text - 파이썬 첫걸음</title>
+    <meta name="description" content="엔트리 블록 코딩 경험자를 위한 파이썬 실습 가이드">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Highlight.js CSS for Dark Theme -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/atom-one-dark.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>Block to Text</h2>
+                <p>Python Guide</p>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#" data-target="README.md" class="active">👋 시작하기 (소개)</a></li>
+                <li><a href="#" data-target="01_variables/README.md">1장. 변수 (Variables)</a></li>
+                <li><a href="#" data-target="02_conditionals/README.md">2장. 조건문 (Conditionals)</a></li>
+                <li><a href="#" data-target="03_loops/README.md">3장. 반복문 (Loops)</a></li>
+                <li><a href="#" data-target="04_operators/README.md">4장. 연산자 (Operators)</a></li>
+                <li><a href="#" data-target="05_lists/README.md">5장. 리스트 (Lists)</a></li>
+                <li><a href="#" data-target="06_functions/README.md">6장. 함수 (Functions)</a></li>
+                <li><a href="#" data-target="07_inputs/README.md">7장. 입력 받기 (Inputs)</a></li>
+                <li><a href="#" data-target="08_modules/README.md">8장. 모듈 (Modules)</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="content-area">
+            <button class="mobile-menu-btn" id="mobile-menu-btn">☰ 목차</button>
+            <div class="markdown-body glass-panel" id="content-display">
+                <!-- Content will be rendered here by app.js -->
+                <div class="loading-state">로딩 중...</div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Marked.js (Markdown parser) -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- Highlight.js (Syntax Highlighting) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/python.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="./app.js"></script>
+</body>
+</html>
